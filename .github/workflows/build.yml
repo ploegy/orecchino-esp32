@@ -16,9 +16,9 @@ jobs:
           arduino-cli core install esp32:esp32
           arduino-cli lib install "NimBLE-Arduino"
           mkdir -p ~/Arduino/libraries/Monocypher/src
-          curl -sL https://raw.githubusercontent.com/LoupVaillant/Monocypher/master/src/monocypher.h -o ~/Arduino/libraries/Monocypher/src/monocypher.h
-          curl -sL https://raw.githubusercontent.com/LoupVaillant/Monocypher/master/src/monocypher.c -o ~/Arduino/libraries/Monocypher/src/monocypher.c
-          printf "name=Monocypher\nversion=4.0.2\n" > ~/Arduino/libraries/Monocypher/library.properties
+          curl -sL https://raw.githubusercontent.com/LoupVaillant/Monocypher/3.1.3/src/monocypher.h -o ~/Arduino/libraries/Monocypher/src/monocypher.h
+          curl -sL https://raw.githubusercontent.com/LoupVaillant/Monocypher/3.1.3/src/monocypher.c -o ~/Arduino/libraries/Monocypher/src/monocypher.c
+          printf "name=Monocypher\nversion=3.1.3\n" > ~/Arduino/libraries/Monocypher/library.properties
       - name: Compile Headless Firmware
         run: |
           arduino-cli compile \
