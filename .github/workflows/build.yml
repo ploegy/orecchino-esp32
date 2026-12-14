@@ -8,13 +8,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: arduino/setup-arduino-cli@v2
-      - name: Install ESP32 Core & NimBLE
+      - name: Install ESP32 Core & Libraries
         run: |
           arduino-cli config init
           arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
           arduino-cli core update-index
           arduino-cli core install esp32:esp32
-          arduino-cli lib install "NimBLE-Arduino"
+          arduino-cli lib install "NimBLE-Arduino" "Monocypher"
       - name: Compile Headless Firmware
         run: |
           arduino-cli compile \
