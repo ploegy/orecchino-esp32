@@ -29,4 +29,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: orecchino-esp32s3-bin
-          path: firmware/orecchino_fw/build/esp32.esp32.esp32s3/*.bin
+          path: firmware/orecchino_fw/**/*.bin
